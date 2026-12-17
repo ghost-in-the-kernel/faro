@@ -1,0 +1,175 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/terms-of-use",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "TermsOfUsePage",
+      "patterns": [
+        "/terms-of-use"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/newsroom",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "NewsroomListPage",
+      "patterns": [
+        "/newsroom"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/study-design",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "StudyDesignPage",
+      "patterns": [
+        "/study-design"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/document-authoring",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "DocumentAuthoringPage",
+      "patterns": [
+        "/document-authoring"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/workflow-automation",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "WorkflowAutomationPage",
+      "patterns": [
+        "/workflow-automation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/about-us",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "AboutUsPage",
+      "patterns": [
+        "/about-us"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/trust-center",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "TrustCenterPage",
+      "patterns": [
+        "/trust-center"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    },
+    {
+      "id": "type:/newsroom/*",
+      "kind": "page-type",
+      "introducedAt": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a",
+      "cls": "NewsroomPage",
+      "patterns": [
+        "/newsroom/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e6ca0ded6a70709c2dbbe4e2d56ab6dbb073a2abfa0fd6a4e62f5fe6a1f6c47a"
+      }
+    }
+  ]
+}
